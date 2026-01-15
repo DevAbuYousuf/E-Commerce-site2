@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Website-Shop</title>
+    <!-- Bootstrap-link -->
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+     <!-- fontAwsame-File-link -->
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <!-- css-link -->
+     <link rel="stylesheet" href="Assects/css/Style.css">
+
+     <style>
+      .product img{
+        width: 100%;
+        height: auto;
+        box-sizing: border-box;
+        object-fit: cover;
+      }
+     </style>
+</head>
+<body>
+    <!-- nav-bar-section-start -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light py-2 fixed-top">
+  <div class="container">
+    <img src="Assects/img/logo1.png" alt="">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span><i id="bar" class="fa-solid fa-bars"></i></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="Shop.html">Shop</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " aria-current="page" href="blog.html">Blog</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " aria-current="page" href="#">About-Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " aria-current="page" href="#">Contact-US</a>
+        </li>
+        <li class="nav-item">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <i onclick="window.location.href='Shop-cart.html';" class="fa-solid fa-bag-shopping"></i>
+        </li>
+    </div>
+  </div>
+</nav>
+    <!-- nav-bar-section-end -->
+   <!-- feature-section-start -->
+    <section id="featured" class="my-4 pb-3 pt-5">
+      <div class="container mt-4 py-4 mx-auto">
+        <h2 class="fw-bold">Our Featured</h2>
+        <hr class="">
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Laboriosam, officia.</p>
+      </div>
+      <div class="row mx-auto container">
+        <div onclick="window.location.href='S-Product.html';" class="product text-center col-lg-3 col-md-4 col-12 my-3">
+         <img class="img-fluid" src="Assects/img/shop/1.jpg" alt=""
+          class="mb-3">
+          <div class="star text-warning mb-2">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h5 class="p-name">Sport Boots</h5>
+          <h4 class="p-price">$92.00</h4>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+           <div class="product text-center col-lg-3 col-md-4 col-sm-12 my-3">
+          <img class="img-fluid" src="Assects/img/featured/4.jpg" alt=""
+          class="mb-3">
+          <div class="star text-warning mb-2">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h5 class="p-name">Sport Boots</h5>
+          <h4 class="p-price">$92.00</h4>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+         <div class="product text-center col-lg-3 col-md-4 col-sm-12 my-3">
+          <img class="img-fluid" src="Assects/img/featured/2.jpg" alt=""
+          class="mb-3">
+          <div class="star text-warning mb-2">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h5 class="p-name">Sport Boots</h5>
+          <h4 class="p-price">$92.00</h4>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+       <div class="product text-center col-lg-3 col-md-4col-sm-12 my-3">
+          <img class="img-fluid" src="Assects/img/featured/3.jpg" alt=""
+          class="mb-3">
+          <div class="star text-warning mb-2">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h5 class="p-name">Sport Boots</h5>
+          <h4 class="p-price">$92.00</h4>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+      <div class="row mx-auto container">
+        <div class="product text-center col-lg-3 col-md-4 col-12 my-3">
+          <img class="img-fluid" src="Assects/img/featured/1.jpg" alt=""
+          class="mb-3">
+          <div class="star text-warning mb-2">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h5 class="p-name">Sport Boots</h5>
+          <h4 class="p-price">$92.00</h4>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+           <div class="product text-center col-lg-3 col-md-4 col-sm-12 my-3">
+          <img class="img-fluid" src="Assects/img/featured/4.jpg" alt=""
+          class="mb-3">
+          <div class="star text-warning mb-2">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h5 class="p-name">Sport Boots</h5>
+          <h4 class="p-price">$92.00</h4>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+         <div class="product text-center col-lg-3 col-md-4 col-sm-12 my-3">
+          <img class="img-fluid" src="Assects/img/shop/3.jpg" alt=""
+          class="mb-3">
+          <div class="star text-warning mb-2">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h5 class="p-name">Sport Boots</h5>
+          <h4 class="p-price">$92.00</h4>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+       <div class="product text-center col-lg-3 col-md-4col-sm-12 my-3">
+          <img class="img-fluid" src="Assects/img/shop/2.jpg" alt=""
+          class="mb-3">
+          <div class="star text-warning mb-2">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h5 class="p-name">Sport Boots</h5>
+          <h4 class="p-price">$92.00</h4>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+      <div class="row mx-auto container">
+        <div class="product text-center col-lg-3 col-md-4 col-12 my-3">
+          <img class="img-fluid" src="Assects/img/shop/19.jpg" alt=""
+          class="mb-3">
+          <div class="star text-warning mb-2">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h5 class="p-name">Sport Boots</h5>
+          <h4 class="p-price">$92.00</h4>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+           <div class="product text-center col-lg-3 col-md-4 col-sm-12 my-3">
+          <img class="img-fluid" src="Assects/img/shop/17.jpg" alt=""
+          class="mb-3">
+          <div class="star text-warning mb-2">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h5 class="p-name">Sport Boots</h5>
+          <h4 class="p-price">$92.00</h4>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+         <div class="product text-center col-lg-3 col-md-4 col-sm-12 my-3">
+          <img class="img-fluid" src="Assects/img/shop/20.jpg" alt=""
+          class="mb-3">
+          <div class="star text-warning mb-2">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h5 class="p-name">Sport Boots</h5>
+          <h4 class="p-price">$92.00</h4>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+       <div class="product text-center col-lg-3 col-md-4col-sm-12 my-3">
+          <img class="img-fluid" src="Assects/img/shop/17.jpg" alt=""
+          class="mb-3">
+          <div class="star text-warning mb-2">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h5 class="p-name">Sport Boots</h5>
+          <h4 class="p-price">$92.00</h4>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+      <div class="row mx-auto container">
+        <div class="product text-center col-lg-3 col-md-4 col-12 my-3">
+          <img class="img-fluid" src="Assects/img/shop/13.jpg" alt=""
+          class="mb-3">
+          <div class="star text-warning mb-2">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h5 class="p-name">Sport Boots</h5>
+          <h4 class="p-price">$92.00</h4>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+           <div class="product text-center col-lg-3 col-md-4 col-sm-12 my-3">
+          <img class="img-fluid" src="Assects/img/shop/11.jpg" alt=""
+          class="mb-3">
+          <div class="star text-warning mb-2">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h5 class="p-name">Sport Boots</h5>
+          <h4 class="p-price">$92.00</h4>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+         <div class="product text-center col-lg-3 col-md-4 col-sm-12 my-3">
+          <img class="img-fluid" src="Assects/img/shop/10.jpg" alt=""
+          class="mb-3">
+          <div class="star text-warning mb-2">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h5 class="p-name">Sport Boots</h5>
+          <h4 class="p-price">$92.00</h4>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+       <div class="product text-center col-lg-3 col-md-4col-sm-12 my-3">
+          <img class="img-fluid" src="Assects/img/shop/1.jpg" alt=""
+          class="mb-3">
+          <div class="star text-warning mb-2">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <h5 class="p-name">Sport Boots</h5>
+          <h4 class="p-price">$92.00</h4>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+       <!-- Pegination-section-start -->
+<nav aria-label="..." class="mt-5">
+  <ul class="pagination">
+    <li class="page-item disabled">
+      <a class="page-link">Previous</a>
+    </li>
+    <li class="page-item active"><a class="page-link" href="#">1</a></li>
+    <li class="page-item">
+      <a class="page-link" href="#" aria-current="page">2</a>
+    </li>
+    <li class="page-item"><a class="page-link" href="#">3</a></li>
+    <li class="page-item">
+      <a class="page-link" href="#">Next</a>
+    </li>
+  </ul>
+</nav>
+      </div>
+
+    </section>
+   <!-- feature-section-end -->
+
+     <!-- Footer-section-start -->
+      <footer class="mt-5 py-5">
+        <div class="row container mx-auto pt-5">
+          <div class="footer-one col-lg-3 col-md-6 col-12">
+            <img src="Assects/img/logo2.png" alt="">
+            <p class="pt-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero, Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima, fugit.</p>
+          </div>
+          <div class="footer-one col-lg-3 col-md-6 col-12">
+            <h5 class="pb-2">Featured</h5>
+            <ul class="text-uppercase list-unstyled">
+              <li><a href="#">men</a></li>
+              <li><a href="#">Women</a></li>
+              <li><a href="#">boys</a></li>
+              <li><a href="#">girls</a></li>
+              <li><a href="#">new arrivals</a></li>
+              <li><a href="#">clothes</a></li>
+            </ul>
+          </div>
+          <div class="footer-one col-lg-3 col-md-6 col-12">
+            <h5 class="pb-2">Contact Us</h5>
+            <div>
+                <h6 class="text-uppercase">Address</h6>
+                <p>Shymoli,Mirpur Road-Dhaka-1207</p>
+            </div>
+            <div>
+                <h6 class="text-uppercase">Phone</h6>
+                <p>01813994574</p>
+            </div>
+            <div>
+                <h6 class="text-uppercase">Email</h6>
+                <p>mdyousuf3.ac@gmail.com</p>
+            </div>
+          </div>
+          <div class="footer-one col-lg-3 col-md-6 col-12">
+            <div class="">
+              <h5 class="pb-2">Instagram</h5>
+              <div class="row">
+                <img class="img-fluid w-25 h-100 m-2" src="Assects/img/insta/1.jpg" alt="">
+                <img class="img-fluid w-25 h-100 m-2" src="Assects/img/insta/2.jpg" alt="">
+                <img class="img-fluid w-25 h-100 m-2" src="Assects/img/insta/3.jpg" alt="">
+                <img class="img-fluid w-25 h-100 m-2" src="Assects/img/insta/4.jpg" alt="">
+                <img class="img-fluid w-25 h-100 m-2" src="Assects/img/insta/5.jpg" alt="">
+              </div>
+            </div>
+          </div>
+          </div>
+          <div class="copyright mt-5">
+            <div class="row container mx-auto">
+              <div class="col-lg-3 col-md-6 col-12">
+                <img src="Assects/img/payment.png" alt="">
+              </div>
+              <div class="pera col-lg-4 col-md-6 col-12 text-nowrap text-center mx-auto">
+               <p>rymo Ecommerce 2021. All Right Reserevid</p>
+              </div>
+              <div class="col-lg-4 col-md-6 col-12 text-center">
+                <a href=""><i class="fab fa-facebook"></i></a>
+                <a href=""><i class="fab fa-twitter"></i></a>
+                <a href=""><i class="fab fa-linkedin-in"></i></a>
+              </div>
+            </div>
+          </div>
+      </footer>
+     <!-- Footer-section-end -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js
+"></script>
+</body>
+</html>
